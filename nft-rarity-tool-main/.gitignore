@@ -18,3 +18,5 @@ data/collections/*/images/
 
 # Generated files
 data/processed/
+
+nft-rarity-tool-main/static/nft-images/
