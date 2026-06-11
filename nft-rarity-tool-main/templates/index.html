@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rarity Sense - NFT Rarity Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Animated NFT Carousels -->
+    <div class="carousel-container left">
+        <div class="carousel carousel-up" id="carousel1"></div>
+        <div class="carousel carousel-down" id="carousel2"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="title">Rarity Sense</h1>
+                <p class="subtitle">An NFT Rarity Predictor</p>
+                <div class="hero-divider"></div>
+            </div>
+        </header>
+
+        <!-- Analyzer Section -->
+        <section class="analyzer-section">
+            <div class="analyzer-card">
+                <!-- Help Button -->
+                <button class="help-button" id="helpButton" aria-label="Help">?</button>
+                
+                <h2>Discover Your NFT's True Value</h2>
+                <p class="description">Upload your NFT to reveal its rarity score and ranking</p>
+                
+                <form id="analyzerForm" enctype="multipart/form-data">
+                    <!-- Collection Selection -->
+                    <div class="form-group">
+                        <label for="collection">Select Collection</label>
+                        <select id="collection" name="collection" required>
+                            <option value="">Choose a collection...</option>
+                            {% for collection in collections %}
+                            <option value="{{ collection }}">{{ collection.upper() }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <!-- Image Upload -->
+                    <div class="form-group">
+                        <label for="imageUpload">Upload NFT Image</label>
+                        <div class="upload-area" id="uploadArea">
+                            <input type="file" id="imageUpload" name="image" accept="image/*" required>
+                            <div class="upload-content">
+                                <div class="upload-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="17 8 12 3 7 8"></polyline>
+                                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                                    </svg>
+                                </div>
+                                <p>Drop your NFT here or click to browse</p>
+                                <span class="file-types">PNG, JPG, GIF, WEBP (max 16MB)</span>
+                            </div>
+                            <div class="preview-container" id="previewContainer" style="display: none;">
+                                <img id="imagePreview" src="" alt="Preview">
+                                <button type="button" class="remove-btn" id="removeImage">×</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="analyze-btn" id="analyzeBtn">
+                        <span class="btn-text">Analyze Rarity</span>
+                        <span class="btn-loader" style="display: none;">
+                            <span class="spinner"></span>
+                            Analyzing...
+                        </span>
+                    </button>
+                </form>
+
+                <!-- Results Section -->
+                <div id="results" class="results" style="display: none;">
+                    <div class="results-header">
+                        <h3 id="nftName"></h3>
+                        <span class="confidence-badge" id="confidenceBadge"></span>
+                    </div>
+
+                    <div class="rarity-score-section">
+                        <div class="score-display">
+                            <div class="score-label">Rarity Score</div>
+                            <div class="score-value" id="rarityScore"></div>
+                            <div class="score-sublabel">Higher is rarer</div>
+                        </div>
+                        <div class="rank-display">
+                            <div class="rank-item">
+                                <span class="rank-label">Rank</span>
+                                <span class="rank-value" id="rankValue"></span>
+                            </div>
+                            <div class="rank-item">
+                                <span class="rank-label">Top</span>
+                                <span class="rank-value" id="percentileValue"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- OpenSea Buttons -->
+                    <div class="opensea-buttons">
+                        <a href="#" id="viewOnOpensea" target="_blank" rel="noopener noreferrer" class="opensea-btn">
+                            <svg width="20" height="20" viewBox="0 0 90 90" fill="none">
+                                <path d="M45 0C20.151 0 0 20.151 0 45C0 69.849 20.151 90 45 90C69.849 90 90 69.849 90 45C90 20.151 69.849 0 45 0ZM22.203 46.512L22.392 46.206L34.101 27.891C34.272 27.63 34.677 27.657 34.803 27.945C36.756 32.328 38.448 37.782 37.656 41.175C37.323 42.57 36.396 44.46 35.352 46.206C35.217 46.458 35.073 46.71 34.911 46.953C34.839 47.061 34.713 47.124 34.578 47.124H22.545C22.221 47.124 22.032 46.773 22.203 46.512ZM74.376 52.812C74.376 53.007 74.277 53.19 74.115 53.298C73.188 53.853 69.921 55.692 68.832 56.925C65.538 61.317 63.027 67.248 57.402 67.248H33.948C25.632 67.248 18.9 60.516 18.9 52.2V51.984C18.9 51.687 19.134 51.453 19.431 51.453H32.373C32.715 51.453 32.976 51.759 32.949 52.101C32.832 53.406 33.066 54.729 33.642 55.944C34.587 57.864 36.558 59.031 38.709 59.031H43.047V55.944H38.763C38.394 55.944 38.133 55.566 38.277 55.233C38.331 55.116 38.43 54.945 38.547 54.747C39.033 53.955 39.753 52.731 40.473 51.327C40.953 50.409 41.379 49.491 41.724 48.591C41.805 48.393 41.886 48.213 41.958 48.024C42.084 47.709 42.201 47.403 42.309 47.097C42.381 46.899 42.453 46.701 42.516 46.512C42.696 45.963 42.84 45.414 42.957 44.883C43.011 44.676 43.074 44.46 43.119 44.262C43.263 43.533 43.344 42.804 43.344 42.093C43.344 41.805 43.326 41.526 43.299 41.238C43.281 40.95 43.236 40.671 43.182 40.383C43.146 40.122 43.101 39.87 43.038 39.609C42.93 39.114 42.795 38.619 42.633 38.124L42.597 38.007C42.525 37.8 42.444 37.602 42.372 37.395C42.174 36.846 41.958 36.306 41.724 35.757C41.625 35.532 41.517 35.298 41.409 35.073C41.229 34.722 41.031 34.371 40.851 34.02C40.761 33.837 40.68 33.645 40.581 33.462C40.473 33.255 40.356 33.057 40.248 32.85C40.131 32.643 40.023 32.436 39.915 32.229L39.141 30.834C39.033 30.636 39.195 30.393 39.402 30.438L41.985 30.834H41.994C42.201 30.888 42.399 30.942 42.606 30.996C42.867 31.068 43.137 31.149 43.398 31.221L43.641 31.293C43.857 31.365 44.073 31.437 44.289 31.518C44.64 31.617 44.982 31.725 45.333 31.842C45.522 31.905 45.702 31.968 45.882 32.04C46.62 32.274 47.295 32.535 47.907 32.805C48.078 32.886 48.249 32.967 48.402 33.057C48.663 33.192 48.933 33.336 49.194 33.489C49.338 33.57 49.473 33.66 49.608 33.741C49.797 33.867 49.977 33.984 50.139 34.11C50.22 34.155 50.283 34.209 50.337 34.263C50.535 34.416 50.724 34.578 50.913 34.731C51.057 34.866 51.192 35.001 51.327 35.145C51.462 35.28 51.597 35.415 51.732 35.559C51.867 35.703 52.002 35.847 52.137 36C52.182 36.054 52.236 36.099 52.281 36.153C52.416 36.315 52.551 36.468 52.668 36.621C52.803 36.774 52.929 36.936 53.046 37.098C53.118 37.206 53.19 37.314 53.262 37.413C53.433 37.638 53.595 37.854 53.73 38.079C53.802 38.196 53.874 38.313 53.937 38.43C54.009 38.547 54.072 38.673 54.144 38.79C54.342 39.141 54.531 39.501 54.702 39.87C54.747 39.987 54.801 40.104 54.846 40.221C54.918 40.392 54.981 40.563 55.035 40.734C55.143 41.031 55.233 41.328 55.305 41.634C55.323 41.715 55.341 41.805 55.359 41.886C55.395 42.030 55.413 42.174 55.431 42.318C55.485 42.633 55.512 42.957 55.512 43.281C55.512 43.488 55.503 43.704 55.485 43.911C55.467 44.172 55.431 44.433 55.377 44.703C55.341 44.883 55.305 45.072 55.251 45.252C55.17 45.576 55.071 45.882 54.963 46.188C54.918 46.323 54.864 46.458 54.819 46.593C54.747 46.773 54.666 46.953 54.585 47.133C54.504 47.313 54.414 47.502 54.333 47.682C54.171 48.024 53.991 48.366 53.802 48.699C53.73 48.825 53.667 48.942 53.595 49.068C53.433 49.302 53.271 49.527 53.118 49.752C53.055 49.851 52.992 49.941 52.947 50.031C52.866 50.166 52.776 50.283 52.695 50.409C52.605 50.553 52.506 50.688 52.416 50.823C52.326 50.958 52.227 51.102 52.137 51.237C52.038 51.381 51.939 51.516 51.84 51.651C51.732 51.804 51.633 51.948 51.534 52.083C51.444 52.227 51.345 52.362 51.255 52.497C51.138 52.677 51.021 52.848 50.904 53.019C50.859 53.082 50.823 53.154 50.778 53.217L50.535 53.604C50.481 53.667 50.4 53.703 50.31 53.703H46.629V59.031H52.137C53.487 59.031 54.774 58.524 55.71 57.633C56.547 56.835 58.068 54.846 59.589 52.569C59.679 52.443 59.841 52.389 59.985 52.434L73.863 56.835C74.079 56.889 74.376 56.682 74.376 56.448V52.812Z" fill="currentColor"/>
+                            </svg>
+                            View on OpenSea
+                        </a>
+                        <a href="#" id="viewCollection" target="_blank" rel="noopener noreferrer" class="opensea-btn secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="14" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect>
+                            </svg>
+                            View Collection
+                        </a>
+                    </div>
+
+                    <div class="traits-section">
+                        <h4>Trait Breakdown</h4>
+                        <div id="traitsContainer" class="traits-container"></div>
+                    </div>
+
+                    <div class="collection-stats">
+                        <h4>Collection Statistics</h4>
+                        <div id="collectionStats" class="stats-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Error Section -->
+                <div id="error" class="error-message" style="display: none;"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Help Modal -->
+    <div class="modal-overlay" id="helpModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Help & Information</h2>
+                <button class="close-button" id="closeModal">×</button>
+            </div>
+            <div class="info-boxes">
+                <div class="info-box">
+                    <h3>What is an NFT?</h3>
+                    <p>A Non-Fungible Token (NFT) is a unique digital asset stored on the blockchain. Unlike cryptocurrencies, each NFT has distinct properties that make it one-of-a-kind.</p>
+                    <p>NFTs can represent digital art, collectibles, in-game items, and more. Ownership and authenticity are verified through blockchain technology, ensuring true digital ownership and provenance.</p>
+                </div>
+                
+                <div class="info-box">
+                    <h3>How Rarity is Calculated</h3>
+                    <p>Our system uses a trait-based statistical approach to determine rarity:</p>
+                    <ul>
+                        <li><strong>Trait Frequency:</strong> We analyze how often each trait appears in the collection</li>
+                        <li><strong>Rarity Score:</strong> Each trait gets a score = 1 / frequency. Rarer traits = higher scores</li>
+                        <li><strong>Total Score:</strong> Sum of all individual trait scores</li>
+                        <li><strong>Ranking:</strong> NFTs ranked by total rarity score</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-quote">May the traits be ever in your favour.</p>
+            <p class="footer-credit">Made by <span class="highlight">Matrix</span></p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

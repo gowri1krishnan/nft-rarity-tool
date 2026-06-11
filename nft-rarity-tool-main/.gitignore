@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# API keys
+.env
+
+# VS Code files
+.vscode/
+
+# NFT downloaded images
+data/collections/*/images/
+
+# Generated files
+data/processed/

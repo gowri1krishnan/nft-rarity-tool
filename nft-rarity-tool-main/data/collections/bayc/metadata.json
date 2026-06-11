@@ -1,0 +1,3154 @@
+[
+  {
+    "token_id": "0",
+    "name": "",
+    "image": "0.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/83dac8699f759e6d6ffa961c04e1e5/ad83dac8699f759e6d6ffa961c04e1e5.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "X Eyes"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Discomfort"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Striped Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "1",
+    "name": "",
+    "image": "1.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/399ac6f35935d93930b68fa64cd307/5d399ac6f35935d93930b68fa64cd307.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Blue Beams"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Vietnam Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "2",
+    "name": "",
+    "image": "2.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/77e0ec6c81f5e588c6b46c864f95c2/7a77e0ec6c81f5e588c6b46c864f95c2.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Sea Captain's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "3",
+    "name": "",
+    "image": "3.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/9d1dcd85e1d8b66f4e6732851958e6/509d1dcd85e1d8b66f4e6732851958e6.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Necklace"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "4",
+    "name": "",
+    "image": "4.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f02c980fd402659a08b5c362ea03ea/cbf02c980fd402659a08b5c362ea03ea.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Golden Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Party Hat 2"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme L"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "5",
+    "name": "",
+    "image": "5.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/2b4b264338a0d97c61d0495e6f9e9e/862b4b264338a0d97c61d0495e6f9e9e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Flipped Brim"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "X Eyes"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Red"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "6",
+    "name": "",
+    "image": "6.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/34186c8c41631bff187d1b8810bc36/8d34186c8c41631bff187d1b8810bc36.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cream"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "S&m Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Crazy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tweed Suit"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "7",
+    "name": "",
+    "image": "7.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a9709dc8467059eafecdd6cf17e1e4/fea9709dc8467059eafecdd6cf17e1e4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Golden Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Stuntman Helmet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Angry"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Wool Turtleneck"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "8",
+    "name": "",
+    "image": "8.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f6e4aa8d29d45f9ad0b22000b68897/f6f6e4aa8d29d45f9ad0b22000b68897.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "9",
+    "name": "",
+    "image": "9.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/255505b78cae1b52485c3c0cd62d29/a0255505b78cae1b52485c3c0cd62d29.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Seaman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Small Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "10",
+    "name": "",
+    "image": "10.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c5c1cacc3f816402eb8225be88777e/46c5c1cacc3f816402eb8225be88777e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dmt"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Hat Red"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "11",
+    "name": "",
+    "image": "11.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f4e2a5cd6ed7310efbd3d6c54d9e51/46f4e2a5cd6ed7310efbd3d6c54d9e51.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Laurel Wreath"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Smoking Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "12",
+    "name": "",
+    "image": "12.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/28d937dcc36c3c6100f7a5bb895c79/f728d937dcc36c3c6100f7a5bb895c79.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Seaman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide Eyed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Discomfort"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "13",
+    "name": "",
+    "image": "13.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/31423afab192a4b8cac09a13e68e9f/2f31423afab192a4b8cac09a13e68e9f.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Police Motorcycle Helmet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "14",
+    "name": "",
+    "image": "14.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/e95923c32a1f8be70c8a05990d0411/3be95923c32a1f8be70c8a05990d0411.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Small Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tanktop"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Diamond Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "15",
+    "name": "",
+    "image": "15.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/b496f5c04a2e015045ec8372b94c88/06b496f5c04a2e015045ec8372b94c88.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Girl's Hair Pink"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme L"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "16",
+    "name": "",
+    "image": "16.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/953e15318fcc146cc6ed78d599f545/6e953e15318fcc146cc6ed78d599f545.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Horns"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Necklace"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "17",
+    "name": "",
+    "image": "17.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/e16892445887e7e77ea5c80bc18cda/b7e16892445887e7e77ea5c80bc18cda.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Commie Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Black"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "18",
+    "name": "",
+    "image": "18.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/55db0e563f2b3e67c78c8e2194e14a/8055db0e563f2b3e67c78c8e2194e14a.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Cyborg"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Vietnam Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "19",
+    "name": "",
+    "image": "19.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a73e85c8c2b4eb1022d9ac7db693e2/40a73e85c8c2b4eb1022d9ac7db693e2.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Hat Black"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Rage"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "20",
+    "name": "",
+    "image": "20.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/770fd8b85b9fde2236639615bc50b0/94770fd8b85b9fde2236639615bc50b0.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme Vuh"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bandolier"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "21",
+    "name": "",
+    "image": "21.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a5ab39c33a20af13baa9a920da6011/30a5ab39c33a20af13baa9a920da6011.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme  ooo"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "22",
+    "name": "",
+    "image": "22.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/74751cbe4a08af77d3bcbe7176b913/2174751cbe4a08af77d3bcbe7176b913.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "S&m Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tuxedo Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "23",
+    "name": "",
+    "image": "23.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/6d0109c0f3a4230e8a74f75b43ef07/4a6d0109c0f3a4230e8a74f75b43ef07.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Trippy"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Pipe"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "24",
+    "name": "",
+    "image": "24.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/743ead25ba719f144a75ad1bf4ebf0/98743ead25ba719f144a75ad1bf4ebf0.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Hypnotized"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Black"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "25",
+    "name": "",
+    "image": "25.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/d854a67335aecdc54a0605b8c2c7da/d3d854a67335aecdc54a0605b8c2c7da.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Guayabera"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "26",
+    "name": "",
+    "image": "26.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/098912079e5a8d46f5526b7cf20ecb/a0098912079e5a8d46f5526b7cf20ecb.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Stuntman Helmet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "27",
+    "name": "",
+    "image": "27.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/efac0ea05e18bb739ebd95cfbfebc0/49efac0ea05e18bb739ebd95cfbfebc0.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Army Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Sleeveless T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "28",
+    "name": "",
+    "image": "28.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/e48d81c1e6c7b6378ac8f84c963ec4/bbe48d81c1e6c7b6378ac8f84c963ec4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Flipped Brim"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "X Eyes"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "29",
+    "name": "",
+    "image": "29.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/287dafd3463a2a8ebdf90345ea6e70/34287dafd3463a2a8ebdf90345ea6e70.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "30",
+    "name": "",
+    "image": "30.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/7a6a99048b04d04b25de9b99e99872/ee7a6a99048b04d04b25de9b99e99872.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Holographic"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tuxedo Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "31",
+    "name": "",
+    "image": "31.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/0c2b08cc7232b6ebe9f15a84a02a02/250c2b08cc7232b6ebe9f15a84a02a02.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dmt"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Party Hat 2"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "32",
+    "name": "",
+    "image": "32.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c78432e3a53efe8d85582db5071bf0/48c78432e3a53efe8d85582db5071bf0.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Halo"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sunglasses"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Hip Hop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "33",
+    "name": "",
+    "image": "33.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a831249294792830eeb684c0c5a9d1/32a831249294792830eeb684c0c5a9d1.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Girl's Hair Pink"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Small Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Vietnam Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "34",
+    "name": "",
+    "image": "34.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/b883d12c74a595d380740cb6571323/f9b883d12c74a595d380740cb6571323.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Hat Red"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Sleeveless T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "35",
+    "name": "",
+    "image": "35.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/4ed8ebbfa286283f0272ef39e6d1e9/6a4ed8ebbfa286283f0272ef39e6d1e9.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Death Bot"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Jovial"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "36",
+    "name": "",
+    "image": "36.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/191837f63964e3ab9770956bef06d4/e7191837f63964e3ab9770956bef06d4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Sailor Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "37",
+    "name": "",
+    "image": "37.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/07c1ef8e4f374c63d4940020920372/d107c1ef8e4f374c63d4940020920372.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bowler"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Striped Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "38",
+    "name": "",
+    "image": "38.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/1998f62c36bcbd4500a711e1723352/001998f62c36bcbd4500a711e1723352.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Cross"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "39",
+    "name": "",
+    "image": "39.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/04277a92d1c8a139088c49acc7ce36/a004277a92d1c8a139088c49acc7ce36.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Leather Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "40",
+    "name": "",
+    "image": "40.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/87dc91d0c5c569ee5b6961ccdb7892/fc87dc91d0c5c569ee5b6961ccdb7892.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Spinner Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Biker Vest"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "41",
+    "name": "",
+    "image": "41.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f838b151d995a643faf442b2ed19b7/66f838b151d995a643faf442b2ed19b7.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Sea Captain's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme  ooo"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "42",
+    "name": "",
+    "image": "42.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/033745f79a011da47b28cf28568674/34033745f79a011da47b28cf28568674.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Baby's Bonnet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Pizza"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Biker Vest"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "43",
+    "name": "",
+    "image": "43.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/abc70274cd9c253c59b952c053e08e/f7abc70274cd9c253c59b952c053e08e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Wool Turtleneck"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "44",
+    "name": "",
+    "image": "44.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/6e4aa0fa90a97be6dd0e5287029e9e/176e4aa0fa90a97be6dd0e5287029e9e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Baby's Bonnet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tweed Suit"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "45",
+    "name": "",
+    "image": "45.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/5eaf4d8ba9efdd6b3e8e1a90645bef/b15eaf4d8ba9efdd6b3e8e1a90645bef.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme Wah"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lumberjack Shirt"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "46",
+    "name": "",
+    "image": "46.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f7d6c0b1b9e202c8d45f6cadbe0903/ebf7d6c0b1b9e202c8d45f6cadbe0903.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Gray"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Heart"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Necklace"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "47",
+    "name": "",
+    "image": "47.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/aacb9666d727b2277547e13053ed42/f8aacb9666d727b2277547e13053ed42.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Sea Captain's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "48",
+    "name": "",
+    "image": "48.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/09484a03daa2aff22e8866234233dd/1209484a03daa2aff22e8866234233dd.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Scumbag"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Prison Jumpsuit"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "49",
+    "name": "",
+    "image": "49.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c568a49b5fb2ca1eb9a10614d4ce44/23c568a49b5fb2ca1eb9a10614d4ce44.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fisherman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "50",
+    "name": "",
+    "image": "50.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/6e9aaaadf7730e935be6dea2ebd19d/356e9aaaadf7730e935be6dea2ebd19d.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Seaman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Sailor Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "51",
+    "name": "",
+    "image": "51.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/4526c6f2a38b40664cea1aca4e8f85/e64526c6f2a38b40664cea1aca4e8f85.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Girl's Hair Short"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Cyborg"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lumberjack Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "52",
+    "name": "",
+    "image": "52.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/5d24e6d1600d41e3abe4a7e2fdf31b/525d24e6d1600d41e3abe4a7e2fdf31b.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "King's Crown"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Work Vest"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "53",
+    "name": "",
+    "image": "53.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a87f3c6c81eb8a8843fbb06656f8ae/15a87f3c6c81eb8a8843fbb06656f8ae.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide Eyed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "54",
+    "name": "",
+    "image": "54.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c24a63e82e3b2335955dd3a3fa61f1/24c24a63e82e3b2335955dd3a3fa61f1.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Leather Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "55",
+    "name": "",
+    "image": "55.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/64fa335e63856a0b58cddfeb41dbba/5d64fa335e63856a0b58cddfeb41dbba.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bunny Ears"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sunglasses"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin Multicolored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lumberjack Shirt"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "56",
+    "name": "",
+    "image": "56.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/b130ccd19161579241c8300b446f9a/a1b130ccd19161579241c8300b446f9a.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Commie Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Crazy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Guayabera"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "57",
+    "name": "",
+    "image": "57.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/1ef4f4c21e1aa204817ae348601ff8/c51ef4f4c21e1aa204817ae348601ff8.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Seaman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme L"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Red"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "58",
+    "name": "",
+    "image": "58.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/5323e2027063c7d656dfb28ca2e566/4c5323e2027063c7d656dfb28ca2e566.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Commie Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Angry"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Discomfort"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "59",
+    "name": "",
+    "image": "59.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/44037342777c0befde7413e563ff64/9344037342777c0befde7413e563ff64.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide Eyed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme Wah"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "60",
+    "name": "",
+    "image": "60.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/ad2f0bc7a8db2040063b9d4076f906/2cad2f0bc7a8db2040063b9d4076f906.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Scumbag"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigar"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Black"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "61",
+    "name": "",
+    "image": "61.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/521df5262b53b40e0c0c45aca9f9d4/a0521df5262b53b40e0c0c45aca9f9d4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cream"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Eyepatch"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bone Tee"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "62",
+    "name": "",
+    "image": "62.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/fc6bce8de83393056761a2960f43fe/a2fc6bce8de83393056761a2960f43fe.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cream"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Heart"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Rage"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tanktop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "63",
+    "name": "",
+    "image": "63.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/0292b5eb7edfd256cfc040c89f6a49/b80292b5eb7edfd256cfc040c89f6a49.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bunny Ears"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sunglasses"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Sailor Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "64",
+    "name": "",
+    "image": "64.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/e764541b4610774e81208558700edd/61e764541b4610774e81208558700edd.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Army Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Navy Striped Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "65",
+    "name": "",
+    "image": "65.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/a5abb33053dc4163a1f6583d89a62a/95a5abb33053dc4163a1f6583d89a62a.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "66",
+    "name": "",
+    "image": "66.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/b91ad15de81d57dd6fa16450b4d3c7/01b91ad15de81d57dd6fa16450b4d3c7.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bayc Flipped Brim"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Blue Dress"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Cross"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "67",
+    "name": "",
+    "image": "67.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/d49d9f4de00fbecd3f1b4683b3413e/39d49d9f4de00fbecd3f1b4683b3413e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Red"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "68",
+    "name": "",
+    "image": "68.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/ffe714386eb54464d5a075fc9f08ed/aeffe714386eb54464d5a075fc9f08ed.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Ww2 Pilot Helm"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "69",
+    "name": "",
+    "image": "69.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/9b7bd5eb6133624b419a82f9c3a581/b89b7bd5eb6133624b419a82f9c3a581.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Seaman's Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme  ooo"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "71",
+    "name": "",
+    "image": "71.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f4887c39c5af76bb3b12c415253432/84f4887c39c5af76bb3b12c415253432.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bowler"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "72",
+    "name": "",
+    "image": "72.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/fd60836c3f627edec8999c2d27055d/b6fd60836c3f627edec8999c2d27055d.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Horns"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Prison Jumpsuit"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "73",
+    "name": "",
+    "image": "73.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/aae65c60e5a554024e07d74896fbe4/12aae65c60e5a554024e07d74896fbe4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Solid Gold"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bandana Blue"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Rage"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Work Vest"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "74",
+    "name": "",
+    "image": "74.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/24d54d9e709ac162eb922b7042f079/5d24d54d9e709ac162eb922b7042f079.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Death Bot"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bowler"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Angry"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Phoneme Vuh"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Guayabera"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "75",
+    "name": "",
+    "image": "75.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/f37a106acae74134d1164bb73f8ca3/e1f37a106acae74134d1164bb73f8ca3.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Golden Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "S&m Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Discomfort"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Bayc T Red"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "76",
+    "name": "",
+    "image": "76.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c8d9012307895e48d1c7c18316ce81/bec8d9012307895e48d1c7c18316ce81.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Toga"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "77",
+    "name": "",
+    "image": "77.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/eda582e07d11e31074be61ebd79775/20eda582e07d11e31074be61ebd79775.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Dumbfounded"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Wool Turtleneck"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "78",
+    "name": "",
+    "image": "78.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/8f883fe0fdabd20c006df4a3105836/aa8f883fe0fdabd20c006df4a3105836.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lab Coat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "79",
+    "name": "",
+    "image": "79.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/52ed40ac7a9a0d0d1c3ef80dabd67a/7952ed40ac7a9a0d0d1c3ef80dabd67a.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lab Coat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "80",
+    "name": "",
+    "image": "80.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/d52f54522aad4e9e3a70187ac6df80/c0d52f54522aad4e9e3a70187ac6df80.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Horns"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tanktop"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Diamond Stud"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Orange"
+      }
+    ]
+  },
+  {
+    "token_id": "81",
+    "name": "",
+    "image": "81.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c639752fdf195648c6a7407b9cb011/50c639752fdf195648c6a7407b9cb011.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Blindfold"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Discomfort"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Cowboy Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "82",
+    "name": "",
+    "image": "82.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/84cbb6911bca2d058951dbaa8d3eb2/3f84cbb6911bca2d058951dbaa8d3eb2.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cream"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sad"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Jovial"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Service"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "83",
+    "name": "",
+    "image": "83.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/ab2969b899eaaba977dc75e4fe4f3c/8bab2969b899eaaba977dc75e4fe4f3c.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cream"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Ww2 Pilot Helm"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tweed Suit"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "84",
+    "name": "",
+    "image": "84.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/07d7ead976cb683a02011f73e16c7c/4707d7ead976cb683a02011f73e16c7c.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Ww2 Pilot Helm"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Coins"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Hawaiian"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "85",
+    "name": "",
+    "image": "85.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/b3366c320591c578043d91f8ab025b/22b3366c320591c578043d91f8ab025b.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bowler"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bloodshot"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Admirals Coat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "86",
+    "name": "",
+    "image": "86.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/229f22f8008103122e224aec945896/46229f22f8008103122e224aec945896.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tuxedo Tee"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "New Punk Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "87",
+    "name": "",
+    "image": "87.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/873498dde955be846a361c017a55c7/2f873498dde955be846a361c017a55c7.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Cheetah"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Bunny Ears"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sunglasses"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Guayabera"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "88",
+    "name": "",
+    "image": "88.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/844339042b80fd9e602ec2cf59f552/a8844339042b80fd9e602ec2cf59f552.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Horns"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide Eyed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Pimp Coat"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Gold Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "89",
+    "name": "",
+    "image": "89.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/3a95ef238a7ed62bb381418c93ed32/bf3a95ef238a7ed62bb381418c93ed32.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Black"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Commie Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "3d"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Dagger"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "90",
+    "name": "",
+    "image": "90.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/0a62cf35247dee2cc93a4b71a5920a/7e0a62cf35247dee2cc93a4b71a5920a.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Golden Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Prussian Helmet"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Hypnotized"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Tweed Suit"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "91",
+    "name": "",
+    "image": "91.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/c1e70dd4ed23b6863f72dfcf99ac9d/21c1e70dd4ed23b6863f72dfcf99ac9d.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "92",
+    "name": "",
+    "image": "92.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/e0eb2cdf0adef7f2c643143bb1abe1/5de0eb2cdf0adef7f2c643143bb1abe1.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Heart"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Jovial"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "93",
+    "name": "",
+    "image": "93.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/ec4d79864ac7f2a5c6046af9c8c7b4/24ec4d79864ac7f2a5c6046af9c8c7b4.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "White"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Fez"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Hip Hop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "94",
+    "name": "",
+    "image": "94.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/07eaea8959a410b0f9ddb2a218d252/d607eaea8959a410b0f9ddb2a218d252.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Zombie"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Kazoo"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "token_id": "95",
+    "name": "",
+    "image": "95.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/d09c05cfb1604b9b83ae77d36cbf2e/dcd09c05cfb1604b9b83ae77d36cbf2e.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Tan"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "S&m Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Scumbag"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Lumberjack Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "96",
+    "name": "",
+    "image": "96.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/77d990afc4f82700bde9bedd4744e8/fc77d990afc4f82700bde9bedd4744e8.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Robot"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Girl's Hair Short"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Sleepy"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Unshaven Cigarette"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  },
+  {
+    "token_id": "97",
+    "name": "",
+    "image": "97.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/4c374fa8293eabae2f0ad45e42e570/9b4c374fa8293eabae2f0ad45e42e570.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Commie Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Heart"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "98",
+    "name": "",
+    "image": "98.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/af2c26859419741c9bd1e37c08d85f/75af2c26859419741c9bd1e37c08d85f.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Death Bot"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Spinner Hat"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Rage"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Stunt Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "99",
+    "name": "",
+    "image": "99.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/42819682a1aa7d442d8d40a9f35259/7242819682a1aa7d442d8d40a9f35259.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Sushi Chef Headband"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Clothes",
+        "value": "Black Holes T"
+      },
+      {
+        "trait_type": "Earring",
+        "value": "Silver Hoop"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Army Green"
+      }
+    ]
+  },
+  {
+    "token_id": "100",
+    "name": "",
+    "image": "100.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d/1444b8613d3d5ce576e0f3e1e344ab/c31444b8613d3d5ce576e0f3e1e344ab.png",
+    "attributes": [
+      {
+        "trait_type": "Fur",
+        "value": "Dark Brown"
+      },
+      {
+        "trait_type": "Hat",
+        "value": "Party Hat 2"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide Eyed"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bored Cigarette"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Yellow"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3738 @@
+[
+  {
+    "token_id": "0",
+    "name": "Azuki #0",
+    "image": "0.png",
+    "image_url": "https://i2c.seadn.io/matic/0x83e5312cf61923d8b93d6659bded1071fa465652/7e0980f6c7ecfbf702f524403feec7/ca7e0980f6c7ecfbf702f524403feec7.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Striking"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Water"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Frown"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Monkey King Staff"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Pink Oversized Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "1",
+    "name": "Azuki #1",
+    "image": "1.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xed5af388653567af2f388e6224dc7c4b3241c544/e2dd0a9fd852949598acf8f5c15c71/93e2dd0a9fd852949598acf8f5c15c71.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Daydreaming"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Hairband"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Lipstick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Gloves"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Qipao with Fur"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "2",
+    "name": "Azuki #2",
+    "image": "2.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/062d1b6c8b6b923b375131c4d9bdb0/c7062d1b6c8b6b923b375131c4d9bdb0.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Red Tassel"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Ruby"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chewing"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Vest"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "3",
+    "name": "Azuki #3",
+    "image": "3.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/566e9af02c750f6a88ba571d829287/19566e9af02c750f6a88ba571d829287.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Careless"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Spiky"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Frog Headphones"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Frog Headband"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "4",
+    "name": "Azuki #4",
+    "image": "4.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/f26036060667bc308d0f8343fee75d/8af26036060667bc308d0f8343fee75d.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Lightning"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Dreadlocks"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Qipao with Fur"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "5",
+    "name": "Azuki #5",
+    "image": "5.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/4029694d9c41effafea60279595898/d34029694d9c41effafea60279595898.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Suspicious"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Red Stripes Face Paint"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Perfecto Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "6",
+    "name": "Azuki #6",
+    "image": "6.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xed5af388653567af2f388e6224dc7c4b3241c544/1f419eef0661735aeb8b1e358e6608/061f419eef0661735aeb8b1e358e6608.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Calm"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Teal Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Alpine Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "7",
+    "name": "Azuki #7",
+    "image": "7.png",
+    "image_url": "https://i2c.seadn.io/matic/0x83e5312cf61923d8b93d6659bded1071fa465652/8aa3b83d64828f754129f147d5cd4e/888aa3b83d64828f754129f147d5cd4e.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Suspicious"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bubble Gum"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Light Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Full Bandana"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "8",
+    "name": "Azuki #8",
+    "image": "8.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/ab6a893ecd001a49daa9c5f342541c/37ab6a893ecd001a49daa9c5f342541c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Blush"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Pixie"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Choker"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "9",
+    "name": "Azuki #9",
+    "image": "9.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/daa019eb95384268fbf5eef0da6d67/f7daa019eb95384268fbf5eef0da6d67.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bat"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "10",
+    "name": "Azuki #10",
+    "image": "10.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xed5af388653567af2f388e6224dc7c4b3241c544/28a91698a360c92051b8fd5d2f293a/2128a91698a360c92051b8fd5d2f293a.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Sakura Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Black Bucket Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "11",
+    "name": "Azuki #11",
+    "image": "11.png",
+    "image_url": "https://i2c.seadn.io/matic/0x83e5312cf61923d8b93d6659bded1071fa465652/2669e5b7a3aa665565528e2c93db9f/8b2669e5b7a3aa665565528e2c93db9f.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Pensive"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Wheat Straw"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Golden Hook Sword"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "12",
+    "name": "Azuki #12",
+    "image": "12.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/0bcfd4e952e4ff1d3cf73a0e891d6b/540bcfd4e952e4ff1d3cf73a0e891d6b.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Suspicious"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Sakura Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "13",
+    "name": "Azuki #13",
+    "image": "13.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/50629320e81728350fddc46316a72a/7550629320e81728350fddc46316a72a.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Teal Long"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Not Bad"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bat"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Light Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "14",
+    "name": "Azuki #14",
+    "image": "14.png",
+    "image_url": "https://i2c.seadn.io/matic/0x83e5312cf61923d8b93d6659bded1071fa465652/6f6da4f33e8846fa37d3fa195a0a92/266f6da4f33e8846fa37d3fa195a0a92.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Red Fang Face Paint"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Bob"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Guitar"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Light Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "15",
+    "name": "Azuki #15",
+    "image": "15.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/d42f963bb895dae120ae94ff9caaea/0dd42f963bb895dae120ae94ff9caaea.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Ruby"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Purple Bun"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Choker"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grin"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "16",
+    "name": "Azuki #16",
+    "image": "16.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/39f9ee4b0dd31c629e03ccadfcd360/4439f9ee4b0dd31c629e03ccadfcd360.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Small Hoop"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Braids"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "420"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Boombox"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Perfecto Jacket"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Distressed Beanie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "17",
+    "name": "Azuki #17",
+    "image": "17.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/8f607b196f7750e8b2c80725f5a94c/e48f607b196f7750e8b2c80725f5a94c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Pierced Eyebrow"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Wheat Straw"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bokken"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Denim Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "18",
+    "name": "Azuki #18",
+    "image": "18.png",
+    "image_url": "https://i2c.seadn.io/matic/0x52541fd75642b519d5b65e493898b507da9450a4/894fe9d210ca7103306b974c0a2a29/88894fe9d210ca7103306b974c0a2a29.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Blue Sunglasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Disheveled"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Chain"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "19",
+    "name": "Azuki #19",
+    "image": "19.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/22c39099bacbc7246598487eeeedc8/9f22c39099bacbc7246598487eeeedc8.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Red Cylinder"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Red Fang Face Paint"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Bun"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Tribal Tattoo"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Floorsweeper"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Qipao with Fur"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "20",
+    "name": "Azuki #20",
+    "image": "20.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/749175d34600d138e8a8d341c26ffd/ec749175d34600d138e8a8d341c26ffd.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Half Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Zanbato"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Camo Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "21",
+    "name": "Azuki #21",
+    "image": "21.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/0705e9e329330d4e7443677bcead87/b00705e9e329330d4e7443677bcead87.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Powder Blue Swept Back"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Zen Headphones"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tactical Knife"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "22",
+    "name": "Azuki #22",
+    "image": "22.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/46ebb52668a650ff6a93f0cd50f4d1/3346ebb52668a650ff6a93f0cd50f4d1.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Azuki Tech Jacket"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Chef Headband"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "23",
+    "name": "Azuki #23",
+    "image": "23.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/7a6fcb49e01bf2642dbcade9d1b1c9/cc7a6fcb49e01bf2642dbcade9d1b1c9.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Amethyst"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Hairband"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Whistling"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hand Seal"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "24",
+    "name": "Azuki #24",
+    "image": "24.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/d194b01c2a57e0b9017546aeeb198b/b5d194b01c2a57e0b9017546aeeb198b.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Joyful"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Maroon Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Frown"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Turquoise Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Pointy Straw Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "25",
+    "name": "Azuki #25",
+    "image": "25.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/a86ff75bc3deb84ad10ba2fbffe6cb/8aa86ff75bc3deb84ad10ba2fbffe6cb.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Maroon Half Bun"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Zen Headphones"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Cloud Poncho"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "26",
+    "name": "Azuki #26",
+    "image": "26.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/aff41c3a0757de6d9f462d8f98632c/fbaff41c3a0757de6d9f462d8f98632c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Striking"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Half Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Shuriken"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "27",
+    "name": "Azuki #27",
+    "image": "27.png",
+    "image_url": "https://i2c.seadn.io/base/0xa27ce29ee99590adcc2bb7a8335b078699e2bb8e/145dcc3c314cc293b03dc8fc185417/a2145dcc3c314cc293b03dc8fc185417.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Sleep Mask"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Blonde Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Lipstick"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "28",
+    "name": "Azuki #28",
+    "image": "28.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/09add8c1ff7a72caa9c432364457d7/e309add8c1ff7a72caa9c432364457d7.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Messy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "29",
+    "name": "Azuki #29",
+    "image": "29.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/8a7a21416b3bc2393a99018732f2ac/008a7a21416b3bc2393a99018732f2ac.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Reading Glasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Floorsweeper"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Kimono with Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "30",
+    "name": "Azuki #30",
+    "image": "30.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/421815b3e21ef17d96671d93ddd6c2/af421815b3e21ef17d96671d93ddd6c2.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Red Stripes Face Paint"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Azuki Sweater"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "31",
+    "name": "Azuki #31",
+    "image": "31.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/c3a80ec7f81a94e3812f8093d8f1eb/f8c3a80ec7f81a94e3812f8093d8f1eb.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Blonde Flowy"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Koi Tattoo"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "32",
+    "name": "Azuki #32",
+    "image": "32.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/2cc61360c4a065c96fae627f3bafb3/4d2cc61360c4a065c96fae627f3bafb3.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Nightshade Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Hoodie"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Black Bucket Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "33",
+    "name": "Azuki #33",
+    "image": "33.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/f209b4a4f4e6f69aa9e00a6432ed53/a1f209b4a4f4e6f69aa9e00a6432ed53.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Corded Earbuds"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Teal Hairband"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Face Mask"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Floral Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "34",
+    "name": "Azuki #34",
+    "image": "34.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/4479e335ea7bf70aeb99f51bfb8858/294479e335ea7bf70aeb99f51bfb8858.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Dress Shirt"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Sloth Headband"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "35",
+    "name": "Azuki #35",
+    "image": "35.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/f5bbdbeb384b57686e9fd5efba9aa6/c7f5bbdbeb384b57686e9fd5efba9aa6.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Maroon Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "36",
+    "name": "Azuki #36",
+    "image": "36.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/63a70a44f7018489dbfa6ab992409c/b563a70a44f7018489dbfa6ab992409c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Black Glasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Buzzcut"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Boombox"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "IKZ Baseball Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "37",
+    "name": "Azuki #37",
+    "image": "37.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/b9e14a16034dc102fa570dc0855e44/4db9e14a16034dc102fa570dc0855e44.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Ruby"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Floorsweeper"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "38",
+    "name": "Azuki #38",
+    "image": "38.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/66c652afe38ce17cba8b4c68e00f17/8a66c652afe38ce17cba8b4c68e00f17.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Joyful"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Camo Tech Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "39",
+    "name": "Azuki #39",
+    "image": "39.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/498cf7992bf6237bcf50391f718ae0/c3498cf7992bf6237bcf50391f718ae0.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Light Armor"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "40",
+    "name": "Azuki #40",
+    "image": "40.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/a24dfff5a514a785ffa6c85f0d875b/93a24dfff5a514a785ffa6c85f0d875b.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Long"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Long Stubble"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Special",
+        "value": "Fireflies"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Straw Poncho"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "41",
+    "name": "Azuki #41",
+    "image": "41.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/485a0e30e2145f0155d43b9fdbd373/2f485a0e30e2145f0155d43b9fdbd373.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Long"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bat"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "42",
+    "name": "Azuki #42",
+    "image": "42.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/30af1188521c3ff92f5a6a6b8e4ffb/6530af1188521c3ff92f5a6a6b8e4ffb.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Amethyst"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Pixie"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Azuki Sweater"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Backwards Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "43",
+    "name": "Azuki #43",
+    "image": "43.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/93bb92f9b9d2d30c522b4fc00bed6f/4293bb92f9b9d2d30c522b4fc00bed6f.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Stud"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Blonde Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Laughing"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bean Juice"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "44",
+    "name": "Azuki #44",
+    "image": "44.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/eaaeea7623dbf690acb5533cb12477/c9eaaeea7623dbf690acb5533cb12477.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Flowy"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Red Panda Headphones"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Frown"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Turquoise Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "45",
+    "name": "Azuki #45",
+    "image": "45.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/5ede1807eeae018861db624806a28d/7b5ede1807eeae018861db624806a28d.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Hopeful"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Purple Dreadlocks"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Zen Headphones"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Laughing"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Turquoise Kimono with Bow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "46",
+    "name": "Azuki #46",
+    "image": "46.png",
+    "image_url": "https://i2c.seadn.io/ethereum/0xed5af388653567af2f388e6224dc7c4b3241c544/bc0a9a47c831323bef7cf0d0642750/64bc0a9a47c831323bef7cf0d0642750.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Striking"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Ponytail"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue Out"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hand Seal"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Frog T-Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "47",
+    "name": "Azuki #47",
+    "image": "47.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/8a394652c0271047dd338791c77834/198a394652c0271047dd338791c77834.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Purple Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Growl"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Skateboard"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Brown Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "48",
+    "name": "Azuki #48",
+    "image": "48.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/109f2edf05a5c76ee25a8fdd3d0711/54109f2edf05a5c76ee25a8fdd3d0711.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Scroll"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Straw Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "49",
+    "name": "Azuki #49",
+    "image": "49.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/5f9785a65a6c7ff7cbc83ac7e0027b/025f9785a65a6c7ff7cbc83ac7e0027b.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Careless"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Maroon Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Growl"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Shuriken"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoshi Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "50",
+    "name": "Azuki #50",
+    "image": "50.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/37bb6e2d688926254c2803e77a2f79/c437bb6e2d688926254c2803e77a2f79.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Wheat Straw"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Turquoise Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Full Bandana"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "51",
+    "name": "Azuki #51",
+    "image": "51.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/096168be4cb673ab6664646f97f6d3/8c096168be4cb673ab6664646f97f6d3.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Lipstick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Sakura Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Ninja Top"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "52",
+    "name": "Azuki #52",
+    "image": "52.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/57695ee481353ffda5728be5e981e8/3257695ee481353ffda5728be5e981e8.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Careless"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Whistling"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Yellow Jumpsuit"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Red Panda Baseball Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "53",
+    "name": "Azuki #53",
+    "image": "53.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/dc68c2cdf98d6065a9ed0959791455/f4dc68c2cdf98d6065a9ed0959791455.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Blue Sunglasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Messy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hand Wrap"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Bloody Bomber"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "54",
+    "name": "Azuki #54",
+    "image": "54.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/f7eaf8f3a5ab3a03e3ef7da297ca1a/d7f7eaf8f3a5ab3a03e3ef7da297ca1a.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Calm"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Violet Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Guitar"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Sloth Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Dark Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "55",
+    "name": "Azuki #55",
+    "image": "55.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/0d174a454a48f48eb88623dae8ff44/350d174a454a48f48eb88623dae8ff44.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Fluffy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Boombox"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Alpine Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "56",
+    "name": "Azuki #56",
+    "image": "56.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/5ebafdcb249884e361713ae9e5fc65/ad5ebafdcb249884e361713ae9e5fc65.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Face Mask"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Gloves"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Hoodie"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "IKZ Baseball Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "57",
+    "name": "Azuki #57",
+    "image": "57.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/e5bc2ab6ea2e540cf813a18cbc4d01/bae5bc2ab6ea2e540cf813a18cbc4d01.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Pierced Eyebrow"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Black Glasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Ponytail"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Scroll"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Light Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "58",
+    "name": "Azuki #58",
+    "image": "58.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/02110450c1519fd264f4fa49a534fc/9e02110450c1519fd264f4fa49a534fc.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Fluffy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Guitar"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Suit with Turtleneck"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "59",
+    "name": "Azuki #59",
+    "image": "59.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/7e7b1e107231e492fdb2e1f9ecaf44/a37e7b1e107231e492fdb2e1f9ecaf44.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Eye Patch"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Long"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Pout"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White T-Shirt"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Backwards Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "60",
+    "name": "Azuki #60",
+    "image": "60.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/e9e3345c7a001f6fa36c538e071c54/07e9e3345c7a001f6fa36c538e071c54.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Bored"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Purple Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Coin"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "61",
+    "name": "Azuki #61",
+    "image": "61.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/a02b4eb0af26b7049b7d8a50cbe0a5/2aa02b4eb0af26b7049b7d8a50cbe0a5.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Eye Patch"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Samurai"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Chain"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Meh"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "62",
+    "name": "Azuki #62",
+    "image": "62.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/7e2a570ea7832e389786949cdf75c6/147e2a570ea7832e389786949cdf75c6.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Meditating"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Coin"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "63",
+    "name": "Azuki #63",
+    "image": "63.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/9b6441322c67544f4a0d351dd8fd46/639b6441322c67544f4a0d351dd8fd46.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Hopeful"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Magenta Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Monk Staff"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Cat Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "64",
+    "name": "Azuki #64",
+    "image": "64.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/4555af5868651bdd0cefab7ea6142d/324555af5868651bdd0cefab7ea6142d.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Face Mask"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "65",
+    "name": "Azuki #65",
+    "image": "65.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/78b69e8d6b8960f5a73db46fd01ce1/4a78b69e8d6b8960f5a73db46fd01ce1.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Whistling"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Cat Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "66",
+    "name": "Azuki #66",
+    "image": "66.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/912198b500d94d4e23e6a7dec03cc7/2a912198b500d94d4e23e6a7dec03cc7.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Meditating"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Not Bad"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Coin"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Green Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "67",
+    "name": "Azuki #67",
+    "image": "67.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/1ce847cb14a5ed472228889f6a8b2a/c91ce847cb14a5ed472228889f6a8b2a.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Amethyst"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Lipstick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hand Wrap"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Tank Top with Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "68",
+    "name": "Azuki #68",
+    "image": "68.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/eb86d3d6fea1a6deeb6c06ffb17258/31eb86d3d6fea1a6deeb6c06ffb17258.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Striking"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Ponytail"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Yellow Bikini"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "69",
+    "name": "Azuki #69",
+    "image": "69.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/0d03939b604e197fd48c15bbe5712f/ee0d03939b604e197fd48c15bbe5712f.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Indifferent"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "420"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hand Seal"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hawaiian Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "70",
+    "name": "Azuki #70",
+    "image": "70.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/754500913918f520396ce2bd44507c/df754500913918f520396ce2bd44507c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Teal Bun"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Tribal Tattoo"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Lipstick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Banner"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Floral Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "71",
+    "name": "Azuki #71",
+    "image": "71.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/9d59cec651bedbe1000fe27ab97af6/d69d59cec651bedbe1000fe27ab97af6.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Disheveled"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Towel"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Brown Yukata"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "72",
+    "name": "Azuki #72",
+    "image": "72.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/67d6889831f53311671a70e4fb8460/0867d6889831f53311671a70e4fb8460.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Grass"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Kimono with Bow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "73",
+    "name": "Azuki #73",
+    "image": "73.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/b96a0637727a61c03a2fb9b58a0f23/5db96a0637727a61c03a2fb9b58a0f23.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Calm"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Red Stripes Face Paint"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Maroon Ponytail"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Frown"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Turquoise Kimono with Bow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "74",
+    "name": "Azuki #74",
+    "image": "74.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/6c8de8722c80f2eea542f685b77922/7d6c8de8722c80f2eea542f685b77922.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Disheveled"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White B"
+      }
+    ]
+  },
+  {
+    "token_id": "75",
+    "name": "Azuki #75",
+    "image": "75.png",
+    "image_url": "https://i2c.seadn.io/ape_chain/0xf94c475b477df1bed3bdd8db0bc37f46cd6d2e3c/025b839f6b4ab75a36d0e90e993ac3/d2025b839f6b4ab75a36d0e90e993ac3.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Pensive"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Pout"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Shuriken"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White T-Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "76",
+    "name": "Azuki #76",
+    "image": "76.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/442bc0bda6873613f9abe2279231c7/ff442bc0bda6873613f9abe2279231c7.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Bubble Gum"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Black Qipao"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Ayaigasa"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  },
+  {
+    "token_id": "77",
+    "name": "Azuki #77",
+    "image": "77.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/05760c5ccb2bd0e8701a356f75a128/af05760c5ccb2bd0e8701a356f75a128.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Careless"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Messy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "420"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Fireball"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Azuki Sweater"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Backwards Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "78",
+    "name": "Azuki #78",
+    "image": "78.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/4ba30a37ca63aae70ef71252b4e2d6/6f4ba30a37ca63aae70ef71252b4e2d6.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Stubble"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Hook Sword"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Perfecto Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "79",
+    "name": "Azuki #79",
+    "image": "79.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/fdea391146523daf897eb6333c49dc/5afdea391146523daf897eb6333c49dc.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Whistling"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "80",
+    "name": "Azuki #80",
+    "image": "80.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/de6b16a9542eacac44b1cf7d81372c/e7de6b16a9542eacac44b1cf7d81372c.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Chill"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Meditating"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Teal Long"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Chain"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Pout"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "81",
+    "name": "Azuki #81",
+    "image": "81.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/f3fcde9d75fbd6ca187f4d9672e649/fff3fcde9d75fbd6ca187f4d9672e649.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Joyful"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Scroll"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Lavender Kimono with Bow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "82",
+    "name": "Azuki #82",
+    "image": "82.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/d6dd2f2ec86804c2696f49f7c22622/add6dd2f2ec86804c2696f49f7c22622.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Frog Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "83",
+    "name": "Azuki #83",
+    "image": "83.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/32381fefaaec3393b44c54ec64649c/8132381fefaaec3393b44c54ec64649c.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Orange Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Kimono with Jacket"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Horns"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "84",
+    "name": "Azuki #84",
+    "image": "84.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/2eee4baa58c66d3ee7c92a719c8737/7e2eee4baa58c66d3ee7c92a719c8737.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Half Bun"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Lantern"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Suikan"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Full Bandana"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "85",
+    "name": "Azuki #85",
+    "image": "85.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/b99eb8bda4c8a5a5417c8e358cd2a4/e2b99eb8bda4c8a5a5417c8e358cd2a4.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Tired"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Hoodie"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Cat Baseball Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "86",
+    "name": "Azuki #86",
+    "image": "86.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/753a8d6c329f40e6d0fabc36e9c04c/f7753a8d6c329f40e6d0fabc36e9c04c.png",
+    "attributes": [
+      {
+        "trait_type": "Ear",
+        "value": "Small Hoop"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Meditating"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Black Fluffy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Chuckle"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Camo Tech Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "87",
+    "name": "Azuki #87",
+    "image": "87.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/7a68a38646c839736ec64bc153c3df/557a68a38646c839736ec64bc153c3df.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Meditating"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Round Purple Sunglasses"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Indigo Long"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smoking"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Fireball"
+      },
+      {
+        "trait_type": "Special",
+        "value": "Fireflies"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Vegan Mink Coat"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Fur Bucket Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Cool Gray"
+      }
+    ]
+  },
+  {
+    "token_id": "88",
+    "name": "Azuki #88",
+    "image": "88.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/7ac10f4d98eb6061796a8ecb1aa3bc/277ac10f4d98eb6061796a8ecb1aa3bc.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Purple Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoodie with Bag"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Backwards Cap"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "89",
+    "name": "Azuki #89",
+    "image": "89.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/426a03c78209f2034d699b6d2940f8/fb426a03c78209f2034d699b6d2940f8.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Suspicious"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Green Samurai"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Meh"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Leather Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Kimono"
+      },
+      {
+        "trait_type": "Headgear",
+        "value": "Fur Bucket Hat"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "90",
+    "name": "Azuki #90",
+    "image": "90.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/5bfe7e8419fb6963ab0fd549532de2/8e5bfe7e8419fb6963ab0fd549532de2.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Ruby"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Pixie"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Floral Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "91",
+    "name": "Azuki #91",
+    "image": "91.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/242697c16824d9056e7b642d7abfd5/64242697c16824d9056e7b642d7abfd5.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Flowy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Toothpick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Bean Juice"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Qipao with Fur"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White A"
+      }
+    ]
+  },
+  {
+    "token_id": "92",
+    "name": "Azuki #92",
+    "image": "92.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/9c4e84d654c7ad9c1e22e4855262af/319c4e84d654c7ad9c1e22e4855262af.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Calm"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Pink Hairband"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Face Mask"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Denim Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "93",
+    "name": "Azuki #93",
+    "image": "93.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/1bb7c6644e72f22afa78926ca10ed8/cb1bb7c6644e72f22afa78926ca10ed8.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Powder Blue Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Meh"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Sakura Katana"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Kimono"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "94",
+    "name": "Azuki #94",
+    "image": "94.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/d25c2d1189af4f58c66c19057d7aa9/b3d25c2d1189af4f58c66c19057d7aa9.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Face",
+        "value": "Seer Eyeband"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blue Bun"
+      },
+      {
+        "trait_type": "Neck",
+        "value": "Choker"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Laughing"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "95",
+    "name": "Azuki #95",
+    "image": "95.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/655b13bfd4bf70b8cb53586b311760/f5655b13bfd4bf70b8cb53586b311760.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Concerned"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Bangs"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Blue Qipao"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White D"
+      }
+    ]
+  },
+  {
+    "token_id": "96",
+    "name": "Azuki #96",
+    "image": "96.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/4410dfd461b5419ab630c624c6a776/994410dfd461b5419ab630c624c6a776.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Pensive"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Brown Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Gaiter"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Zanbato"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "White Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Off White C"
+      }
+    ]
+  },
+  {
+    "token_id": "97",
+    "name": "Azuki #97",
+    "image": "97.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/622ca1fa90c5dc158a605b76b6e15d/1f622ca1fa90c5dc158a605b76b6e15d.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Closed"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Silver Swept Back"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Toothpick"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Zanbato"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Red Panda T-Shirt"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Dark Blue"
+      }
+    ]
+  },
+  {
+    "token_id": "98",
+    "name": "Azuki #98",
+    "image": "98.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/30b437a44ce924be691d0c96660666/c830b437a44ce924be691d0c96660666.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Determined"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Blonde Short Spiky"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Human"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Face Mask"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Coin"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Fur Hoodie"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Dark Purple"
+      }
+    ]
+  },
+  {
+    "token_id": "99",
+    "name": "Azuki #99",
+    "image": "99.png",
+    "image_url": "https://i2c.seadn.io/base/0x13700df6391c3bcc95286ab8182bdb57cc1be826/97b8eafe133eeb734cad0781f22f32/f797b8eafe133eeb734cad0781f22f32.png",
+    "attributes": [
+      {
+        "trait_type": "Eyes",
+        "value": "Focused"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Magenta Messy"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Relaxed"
+      },
+      {
+        "trait_type": "Offhand",
+        "value": "Sake"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Azuki Track Jacket"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Red"
+      }
+    ]
+  }
+]
